@@ -44,7 +44,5 @@ next-env.d.ts
 *.docx
 
 # Temporary files
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
+ 
 config.bat
