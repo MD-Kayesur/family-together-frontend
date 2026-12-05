@@ -17,7 +17,7 @@ export function getBackendUrl(): string {
   url = url.replace(/\/docs$/i, "");
   url = url.replace(/\/api$/i, "");
   url = url.replace(/\/+$/, "");
-
+// render url
   return url || "https://family-together-backend-f18y.onrender.com";
 }
 
